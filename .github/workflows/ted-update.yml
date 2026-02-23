@@ -1,4 +1,3 @@
-```yaml
 name: Update TED Leads Tracker
 
 on:
@@ -29,4 +28,3 @@ jobs:
           GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
           GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
         run: python ted_to_sheets_cloud.py
-```
